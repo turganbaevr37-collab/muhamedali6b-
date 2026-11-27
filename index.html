@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPORT AR — спорт құралдары 3D-де</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+</head>
+<body>
+<header>
+  <a class="logo" href="#">SPORT<span>AR</span></a>
+  <nav><a href="#ar">AR модельдер</a><a href="#about">Қалай қолдану</a></nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Спортты өз бөлмеңде көр</h1>
+    <p>Модельді таңда, айналдырып қара, содан кейін телефон камерасы арқылы нақты кеңістікке қой.</p>
+  </section>
+
+  <section id="ar" class="stage">
+    <div class="viewer">
+      <model-viewer id="mv" src="models/football.glb" alt="Футбол добы"
+        ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto"
+        camera-controls auto-rotate touch-action="pan-y"
+        shadow-intensity="1" exposure="1">
+        <button slot="ar-button" class="ar-btn">📱 AR режимінде көру</button>
+      </model-viewer>
+      <p id="status" role="status">Модель жүктелуде…</p>
+    </div>
+
+    <aside>
+      <div id="tabs" class="tabs"></div>
+      <h2 id="name"></h2>
+      <p id="desc"></p>
+      <dl id="facts"></dl>
+      <div class="controls">
+        <button id="rotate" aria-pressed="true">⏸ Айналуды тоқтату</button>
+        <button id="reset">↺ Бастапқы көрініс</button>
+      </div>
+      <p id="arNote" class="note" hidden>AR тек телефонда немесе планшетте ашылады.</p>
+    </aside>
+  </section>
+
+  <section id="about" class="steps">
+    <h2>Қалай қолдану керек</h2>
+    <ol>
+      <li><b>Сайтты телефоннан аш.</b> Android (Chrome) немесе iPhone (Safari).</li>
+      <li><b>«AR режимінде көру» батырмасын бас.</b> Камераға рұқсат бер.</li>
+      <li><b>Еденге не үстелге бағытта.</b> Модельді саусақпен жылжытып, бұр.</li>
+    </ol>
+  </section>
+</main>
+
+<footer>SPORT AR · HTML, CSS, JavaScript</footer>
+<script src="script.js"></script>
+</body>
+</html>
